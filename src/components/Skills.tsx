@@ -2,7 +2,7 @@ export default function Skills() {
   const skillCategories = [
     {
       category: "Languages",
-      skills: ["JavaScript", "TypeScript", "C#", "SQL"],
+      skills: ["JavaScript", "TypeScript"],
     },
     {
       category: "Frontend",

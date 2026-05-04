@@ -10,7 +10,7 @@ export default function Projects() {
               <h3>
                 <a
                   className="inline-flex items-baseline font-medium leading-tight text-slate-200 hover:text-teal-300 focus-visible:text-teal-300 group/link text-base"
-                  href="#"
+                  href="https://project-buddy-ai.vercel.app/"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -29,7 +29,9 @@ export default function Projects() {
               </ul>
             </div>
             <div className="z-10 sm:order-1 sm:col-span-2">
-               <div className="rounded border-2 border-slate-200/10 transition group-hover:border-slate-200/30 sm:order-1 sm:col-span-2 sm:translate-y-1 bg-slate-800 h-20 w-full flex items-center justify-center text-slate-500 font-mono text-xs">AI</div>
+               <div className="rounded border-2 border-slate-200/10 transition group-hover:border-slate-200/30 sm:order-1 sm:col-span-2 sm:translate-y-1 bg-slate-800 h-20 w-full flex items-center justify-center text-slate-500 font-mono text-xs">
+                <img src="/Buddy.png" alt="ProjectBuddy AI" />
+               </div>
             </div>
           </div>
         </li>
@@ -42,7 +44,7 @@ export default function Projects() {
               <h3>
                 <a
                   className="inline-flex items-baseline font-medium leading-tight text-slate-200 hover:text-teal-300 focus-visible:text-teal-300 group/link text-base"
-                  href="#"
+                  href="https://github.com/OEIO-com/bas-frontend"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -54,13 +56,15 @@ export default function Projects() {
                 A robust hardware and software integration aimed at solving attendance fraud in universities. Leverages biometric data for secure and accurate attendance tracking.
               </p>
               <ul className="mt-2 flex flex-wrap" aria-label="Technologies used">
-                <li className="mr-1.5 mt-2"><div className="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300">C#</div></li>
-                <li className="mr-1.5 mt-2"><div className="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300">Hardware Integration</div></li>
-                <li className="mr-1.5 mt-2"><div className="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300">SQL</div></li>
+                <li className="mr-1.5 mt-2"><div className="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300">Firebase</div></li>
+                <li className="mr-1.5 mt-2"><div className="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300">Node.js</div></li>
+                <li className="mr-1.5 mt-2"><div className="flex items-center rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300">TypeScript</div></li>
               </ul>
             </div>
              <div className="z-10 sm:order-1 sm:col-span-2">
-                <div className="rounded border-2 border-slate-200/10 transition group-hover:border-slate-200/30 sm:order-1 sm:col-span-2 sm:translate-y-1 bg-slate-800 h-20 w-full flex items-center justify-center text-slate-500 font-mono text-xs">BAS</div>
+                <div className="rounded border-2 border-slate-200/10 transition group-hover:border-slate-200/30 sm:order-1 sm:col-span-2 sm:translate-y-1 bg-slate-800 h-20 w-full flex items-center justify-center text-slate-500 font-mono text-xs">
+                <img src="/BAS.png" alt="" className="h-full w-full object-cover" />
+              </div>
             </div>
           </div>
         </li>
