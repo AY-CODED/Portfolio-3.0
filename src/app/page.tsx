@@ -23,7 +23,7 @@ export default function Home() {
                 Senior Frontend Developer
               </h2>
               <p className="mt-4 max-w-xs leading-normal text-slate-400">
-                Co-founder of AuraLabs. I build accessible, high-performance, and high-end digital experiences.
+                Co-founder of ProjectBuddy AI. I build accessible, high-performance, and high-end digital experiences.
               </p>
 
               <Navigation />
